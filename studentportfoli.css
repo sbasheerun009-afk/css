@@ -1,0 +1,135 @@
+/* General Styling */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: black;
+    line-height: 1.6;
+}
+
+/* Header & Navigation */
+header{
+    background-color:white;
+    color: black;
+    padding: 20px;
+    text-align: center;
+}
+
+nav{
+    margin-top: 10px;
+    color:black;
+}
+
+nav a{
+    background-color: red;
+    color:white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+/* Section Styling */
+section{
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* About Me Section */
+#about p{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* Education Table */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td{
+    border: 1px solid #dc1512;
+}
+
+th{
+    background-color: #3498db;
+    color: white;
+    padding: 12px;
+}
+
+td{
+    padding: 10px;
+    text-align: center;
+}
+
+/* Skills Section */
+#skills ul{
+    margin-left: 25px;
+    margin-top: 10px;
+}
+
+#skills li{
+    margin-bottom: 8px;
+    color: rgb(17, 1, 1);
+}
+
+/* Projects Section */
+.project{
+    border: 1px solid #ccc;
+    background-color: #ecf0f1;
+    color:#dc1512;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+/* Forms */
+form{
+    margin-top: 15px;
+}
+
+label{
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+input,
+textarea,
+select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+button{
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button:hover{
+    background-color: #2980b9;
+}
+
+/* Footer */
+footer{
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
