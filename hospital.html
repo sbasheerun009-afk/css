@@ -4,22 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hospital Appointment Booking System</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="hospital.css">
 </head>
 
 <body>
+
+    <!-- Header -->
     <header>
         <h1>City Care Hospital</h1>
 
         <nav>
-            <a href="#about">About</a> 
-            <a href="#doctors">Doctors</a> 
-            <a href="#appointment">Appointment</a> 
-            <a href="#emergency">Emergency</a> 
+            <a href="#about">About</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#appointment">Appointment</a>
+            <a href="#emergency">Emergency</a>
             <a href="#contact">Location</a>
         </nav>
     </header>
 
     <main>
+
+        <!-- About -->
         <section id="about">
             <h2>About Our Hospital</h2>
 
@@ -31,18 +38,23 @@
             <h3>Facilities Offered</h3>
 
             <ul>
-                <li>24/7 Emergency Services</li> 
-                <li>Advanced Diagnostic Laboratory</li> 
-                <li>Pharmacy Services</li> 
-                <li>Ambulance Facility</li> 
+                <li>24/7 Emergency Services</li>
+                <li>Advanced Diagnostic Laboratory</li>
+                <li>Pharmacy Services</li>
+                <li>Ambulance Facility</li>
                 <li>Specialized Doctors</li>
-    
             </ul>
         </section>
+
+        <!-- Doctors -->
         <section id="doctors">
+
+            <center>
+
             <h2>Doctors Information</h2>
 
             <table border="1" cellpadding="10">
+
                 <thead>
                     <tr>
                         <th>Doctor Name</th>
@@ -53,6 +65,7 @@
                 </thead>
 
                 <tbody>
+
                     <tr>
                         <td>Dr. Priya Sharma</td>
                         <td>Cardiologist</td>
@@ -73,16 +86,24 @@
                         <td>12 Years</td>
                         <td>Mon - Sat</td>
                     </tr>
+
                 </tbody>
+
             </table>
+
+            </center>
+
         </section>
+
+        <!-- Appointment Form -->
         <section id="appointment">
+
             <h2>Book an Appointment</h2>
 
-            <form>
+            <form action="#" method="post">
 
                 <label for="name">Patient Name:</label><br>
-                <input type="text" id="name" name="name" required minlength="3"><br><br>
+                <input type="text" id="name" name="name" minlength="3" required><br><br>
 
                 <label for="email">Email:</label><br>
                 <input type="email" id="email" name="email" required><br><br>
@@ -93,7 +114,7 @@
                     id="mobile"
                     name="mobile"
                     pattern="[0-9]{10}"
-                    placeholder="10-digit mobile number"
+                    placeholder="10-digit Mobile Number"
                     required><br><br>
 
                 <label for="age">Age:</label><br>
@@ -114,40 +135,60 @@
                 <label for="female">Female</label>
 
                 <input type="radio" id="other" name="gender" value="Other">
-                <label for="other">Other</label><br><br>
+                <label for="other">Other</label>
+
+                <br><br>
 
                 <label for="doctor">Select Doctor:</label><br>
 
                 <select id="doctor" name="doctor" required>
+
                     <option value="">--Select Doctor--</option>
-                    <option>Dr. Priya Sharma</option>
-                    <option>Dr. Rajesh Kumar</option>
-                    <option>Dr. Anjali Reddy</option>
-                </select><br><br>
+                    <option value="Priya">Dr. Priya Sharma</option>
+                    <option value="Rajesh">Dr. Rajesh Kumar</option>
+                    <option value="Anjali">Dr. Anjali Reddy</option>
+
+                </select>
+
+                <br><br>
 
                 <label for="date">Appointment Date:</label><br>
-                <input type="date" id="date" name="date" required><br><br>
+
+                <input type="date" id="date" name="date" required>
+
+                <br><br>
 
                 <label for="symptoms">Symptoms:</label><br>
+
                 <textarea
                     id="symptoms"
                     name="symptoms"
                     rows="4"
                     cols="40"
-                    required></textarea><br><br>
+                    required></textarea>
+
+                <br><br>
 
                 <input type="submit" value="Book Appointment">
 
             </form>
+
         </section>
+
+        <!-- Emergency -->
         <aside id="emergency">
+
             <h2>Emergency Contact</h2>
 
             <p><strong>Ambulance:</strong> <a href="tel:108">108</a></p>
 
             <p><strong>Emergency Helpline:</strong> <a href="tel:1800123456">1800-123-456</a></p>
+
         </aside>
+
+        <!-- Media -->
         <section>
+
             <h2>Hospital Introduction Video</h2>
 
             <video width="400" controls>
@@ -161,8 +202,12 @@
                 <source src="emergency-announcement.mp3" type="audio/mpeg">
                 Your browser does not support the audio tag.
             </audio>
+
         </section>
+
+        <!-- Location -->
         <section id="contact">
+
             <h2>Hospital Location</h2>
 
             <iframe
@@ -170,17 +215,19 @@
                 width="600"
                 height="450"
                 style="border:0;"
-                allowfullscreen=""
-                loading="lazy">
+                loading="lazy"
+                allowfullscreen
+                title="Hospital Location">
             </iframe>
+
         </section>
 
     </main>
 
+    <!-- Footer -->
     <footer>
         <p>&copy; 2026 City Care Hospital. All Rights Reserved.</p>
     </footer>
 
 </body>
 </html>
-```
